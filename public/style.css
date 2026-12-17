@@ -1,0 +1,183 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  background-image: url('background.jpg') ;
+  background-size: cover;
+
+
+}
+
+
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+a{
+    text-decoration: none;
+    color: #333;
+}
+
+
+
+nav{
+
+
+   background-image: linear-gradient(to right, #dad9de, #d8e0de);
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    flex-direction: row;
+     padding: 0.75rem 1rem;
+  gap: clamp(0.5rem, 3vw, 2rem);
+    
+    
+
+    
+
+}
+
+
+.menu ul{
+    display:flex;
+    list-style: none;
+    justify-content: space-between;
+   
+    margin: 0;
+  padding: 0;
+  gap: clamp(0.5rem, 3vw, 2rem);
+  align-items: center;
+   
+
+}
+
+.menu{
+    position: static; /* remove hard-coded left */
+  margin-inline: clamp(0.5rem, 6vw, 2rem);
+  padding: 0.35rem 1rem;
+  /* border: 0.125rem solid rgba(0,0,0,0.6); */
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+    
+
+}
+
+.logo{
+    
+      font-size: clamp(1.4rem, 3.5vw, 2.5rem);
+     padding-left: 0.75rem;
+}
+
+#logo-part{
+    color:rgb(81, 3, 117);
+}
+
+.contact_us{
+   position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .35rem .6rem;
+  /* border: 0.125rem solid rgba(0,0,0,0.6); */
+  border-radius: 25px;
+  background: rgba(255,255,255,0.05);
+}
+
+
+.mode{
+    position:static;
+    right:3.5rem;
+    
+}
+.profile-image{
+    border-radius: 50%;
+    
+}
+
+.profile-photo{
+   margin-top: clamp(1.5rem, 8vh, 6rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.description{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background: none;
+}
+
+#dev,#singh{
+    
+    color:orangered;
+}
+#description2{
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    font-weight: bold;
+
+}
+#descricption-last-text{
+    margin-top: 0px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+
+
+#about-para{
+    padding-top: 0px;
+    margin-top: 0px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color:brown;
+   font-family: "Amatic SC", sans-serif;
+   font-size: clamp(1.25rem, 4vw, 2.5rem);
+  
+   
+   
+}
+
+#contact-resume-btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#btncontact,#btnresume{
+    padding-top:25px;
+    padding-bottom: 25px;
+    border-radius: 40px;
+    padding-left: 25px;
+    padding-right:50px;
+    margin:25px;
+    font-size: 35px;
+    background-image: linear-gradient(to right, #314755 0%, #26a0da 51%, #314755 100%);
+     text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+#btncontact:hover,#btnresume:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+
